@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header{
+ margin: 47px 0px 0px 42px;
+
+}
+
+.menu-link{
+    margin-left: 32px;
+    color: #17233D;
+    text-align: center;
+    font-weight: 400;
+    font-size: 17px;
+}
+.button-sign{
+   margin-left: 32px; 
+   background-color: #4CB538;
+   color: #fff;
+   width: 124px;
+   height: 51px;
+   border: none;
+   border-radius: 5PX;
+   cursor: pointer;
+
+}
+
+img{
+    display: inline-block;
+    margin-left: 121px;
+    width: 500px;
+    height: auto;
+    
+}
+
+h1{ 
+    width: 582px;
+    font-size: 62px;
+    font-weight: 700;
+    color: #161A49;
+    letter-spacing: 5px;
+}
+
+p{
+    width: 493px;
+    margin-top: 32px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #4B505A;
+}
+
+section{ 
+    display: inline-block;
+    margin: 47px 0px 0px 84px;
+    
+}
+
+.button-learn{
+    margin-top: 32px;
+    background-color: #4CB538;
+    color: #fff;
+    width: 124px;
+    height: 51px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+@media (max-width: 900px){
+
+.container{
+    text-align: right;
+}
+
+.menu-link{
+    display: none;
+}
+
+.button-sign{
+    margin: 0;
+}
+
+img{
+    display: block;
+    width: 90%;
+    margin: 40px auto;
+}
+
+section{
+    display: block;
+    text-align: center;
+    margin: 0;
+    padding: 0 20px;
+}
+
+h1{
+    width: 100%;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+p{
+    width: 100%;
+    font-size: 16px;
+}
+
+.button-learn{
+    margin-top: 24px;
+}
+
+}
